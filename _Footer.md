@@ -1,1 +1,1 @@
-This is another test page
+This is just a footer
